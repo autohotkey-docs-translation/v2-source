@@ -15,6 +15,11 @@
 <p><a href="v2-changes.htm">Changes from v1.1 to v2.0</a> covers the differences between v1.1 and v2.0.</p>
 <p>For full technical details of changes, refer to <a href="https://github.com/AutoHotkey/AutoHotkey">GitHub</a>.</p>
 
+<h2 id="v2.0.34">2.0.34 - December 11, 2026</h2>
+<p>There are no functional changes to the main AutoHotkey binaries in this release.</p>
+<p>Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).</p>
+<p>Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.</p>
+
 <h2 id="v2.0.33">2.0.33 - November 28, 2026</h2>
 <p>Several changes have been made in an effort to reduce <a href="misc/FalsePositives.htm">malware false positives</a>.</p>
 <p>AutoHotkey executable files depend on a number of C runtime functions which were originally statically linked into each file to avoid the need to install an additional Visual C++ runtime. AutoHotkey now links to the Universal CRT instead, which is pre-installed and updated as a system component on Windows 10 and later. For Windows 7, 8 and 8.1 systems, refer to <a href="misc/FalsePositives.htm#crt">C Runtime Library</a>.</p>
